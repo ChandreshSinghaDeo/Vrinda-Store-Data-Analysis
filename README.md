@@ -44,3 +44,6 @@ The data represents sales activity for the year 2022.
 - Improve conversion and delivery efficiency to maximize revenue.
 
 ## 📁 Project Structure
+Vrinda-Store-Data-Analysis/
+│── Vrinda_Store_Analysis.xlsx
+│── README.md
